@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scenario>
+<scalar>
+    <name>max_accel_duration</name>
+    <value>10000</value>
+    <type>uint64_t</type>
+    <description>
+	Optimal acceleration duration (ms)
+	</description>
+</scalar>
+<scalar>
+    <name>start_preci</name>
+    <value>0.1</value>
+    <type>double</type>
+    <description>
+	Precision required at the starting point (m)
+	</description>
+</scalar>
+<scalar>
+    <name>long_traj</name>
+    <value>10.0</value>
+    <type>double</type>
+    <description>
+	Length of the rectangle trajectory (m)
+	</description>
+</scalar>
+<scalar>
+    <name>larg_traj</name>
+    <value>5.0</value>
+    <type>double</type>
+    <description>
+	Width of the rectangle trajectory (m)
+	</description>
+</scalar>
+<scalar>
+    <name>dist_accel</name>
+    <value>1.0</value>
+    <type>double</type>
+    <description>
+	Distance for the Acceleration / Deceleration (m)
+	</description>
+</scalar>
+<scalar>
+    <name>manoeuvre_steer_angle</name>
+    <value>15.0</value>
+    <type>double</type>
+    <description>
+	Steering angle reference for quarter-turn (can be different in reality due to lack of precision) (degree)
+	</description>
+</scalar>
+<scalar>
+    <name>matching_speed</name>
+    <value>8.0</value>
+    <type>double</type>
+    <description>
+	Speed during the following phase (m/s)
+	</description>
+</scalar>
+<scalar>
+    <name>manoeuvre_speed</name>
+    <value>0.1</value>
+    <type>double</type>
+    <description>
+	Speed during the manoeuvre phase (m/s)
+	</description>
+</scalar>
+
+<!--
+<point>
+    <name>pt_start</name>
+    <value>
+		<x>0.0</x>
+		<y>0.0</y>
+		<theta>0.0</theta>
+    </value>
+    <type>double</type>
+    <description>
+	Starting point (origin)
+	</description>
+</point>
+-->
+</scenario>
